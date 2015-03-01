@@ -8,10 +8,10 @@ sudo env ALPS_CONFIG=$PWD/local.cfg.yml ../bin/uwsgi ../alps-uwsgi.ini &
 sudo service nginx start
 ```
 
-##### `alps-uwsgi.ini`
+##### alps-uwsgi.ini
 ```
 [uwsgi]
-chdir=/home/jaewon/alps/alps-env/alps/alps
+chdir=/path/to/your/directory/contains/app.py
 callable=app
 module=app
 socket=/tmp/alps-uwsgi.sock
