@@ -1,9 +1,21 @@
 #### 가상환경 실행, uwsgi 시작, nginx 시작
 (현재 디렉토리가 프로젝트 루트인 경우)
+(현재 디렉토리에 config 파일 `local.cfg.yml`가 있다고 가정)
+
 ```console
 source ../bin/activate
 sudo env ALPS_CONFIG=$PWD/local.cfg.yml ../bin/uwsgi ../alps-uwsgi.ini &
 sudo service nginx start
+```
+
+##### `alps-uwsgi.ini`
+```
+[uwsgi]
+chdir=/home/jaewon/alps/alps-env/alps/alps
+callable=app
+module=app
+socket=/tmp/alps-uwsgi.sock
+chmod-socket=666
 ```
 
 #### nginx 로그 보기
