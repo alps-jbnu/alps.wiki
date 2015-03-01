@@ -1,5 +1,6 @@
 #### 가상환경 실행, uwsgi 시작, nginx 시작
 (현재 디렉토리가 프로젝트 루트인 경우)
+
 (현재 디렉토리에 config 파일 `local.cfg.yml`가 있다고 가정)
 
 ```console
