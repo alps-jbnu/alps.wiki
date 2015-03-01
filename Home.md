@@ -37,6 +37,7 @@ createdb alps -E utf8 -T postgres
 ```
 
 #### 테스트
+(테스트 데이터베이스를 따로 만드세요.)
 ```console
 py.test .
 py.test . --database-url=postgresql:///alps_test
