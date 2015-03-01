@@ -7,32 +7,48 @@ sudo service nginx start
 ```
 
 ### nginx 로그 보기
-subl /var/log/nginx/error.log
-subl /var/log/nginx/access.log
+```console
+cat /var/log/nginx/error.log
+cat /var/log/nginx/access.log
+```
 
 ### DB 설치
+```console
 sudo apt-get install postgresql
+```
 
 ### DB 세팅
+```console
 createuser -s `whoami`
 createdb alps -E utf8 -T postgres
+```
 
 ### 테스트
+```console
 py.test .
 py.test . --database-url=postgresql:///alps_test
+```
 
 ### 마이그레이션(업그레이드)
+```console
 alps migration postgresql:///alps "alembic upgrade head"
+```
 
 ### 마이그레이션(다운그레이드)
+```console
 alps migration postgresql:///alps "alembic downgrade <revision_id>"
+```
 
 ### 마이그레이션 업그레이드 확인
+```console
 ./check_migration.sh alps diff.sql
 cat diff.sql
+```
 
 ### 테스트 로컬 서버 실행
+```console
 alps runserver -c local.cfg.yml
+```
 
 
 
