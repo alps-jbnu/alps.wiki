@@ -1,4 +1,4 @@
-### 가상환경 실행, uwsgi 시작, nginx 시작
+#### 가상환경 실행, uwsgi 시작, nginx 시작
 (현재 디렉토리가 프로젝트 루트인 경우)
 ```console
 source ../bin/activate
