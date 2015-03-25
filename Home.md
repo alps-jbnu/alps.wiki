@@ -71,7 +71,7 @@ pip install psycopg2
 ```
 
 #### lxml 패키지 설치를 위해 필요한 패키지
-```
+```console
 sudo apt-get install libxml2-dev libxslt-dev python-dev
 ```
 
