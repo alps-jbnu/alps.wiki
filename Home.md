@@ -64,5 +64,14 @@ cat diff.sql
 alps runserver -c local.cfg.yml
 ```
 
+#### PostgreSQL DB를 이용한 테스트를 할 경우
+```console
+sudo apt-get install postgresql-server-dev-9.3
+pip install psycopg2
+```
 
+#### lxml 패키지 설치를 위해 필요한 패키지
+```
+sudo apt-get install libxml2-dev libxslt-dev python-dev
+```
 
