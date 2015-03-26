@@ -81,4 +81,6 @@ http://areyouahuman.com 에 로그인하여 발급받을 수 있습니다.
 #### SENTRY_DSN
 https://alps-jbnu-sentry.herokuapp.com 에 로그인하여 확인 가능
 
+#### SMTP 설정
+[Mandrill](https://mandrillapp.com)에 alps.jbnu@gmail.com 계정으로 로그인
 
