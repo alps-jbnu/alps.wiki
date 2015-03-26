@@ -75,3 +75,10 @@ pip install psycopg2
 sudo apt-get install libxml2-dev libxslt-dev python-dev
 ```
 
+#### AYAH 모듈 publisher 및 scoring 키
+http://areyouahuman.com 에 로그인하여 발급받을 수 있습니다.
+
+#### SENTRY_DSN
+https://alps-jbnu-sentry.herokuapp.com 에 로그인하여 확인 가능
+
+
