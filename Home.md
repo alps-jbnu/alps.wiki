@@ -79,7 +79,7 @@ sudo apt-get install libxml2-dev libxslt-dev python-dev
 http://areyouahuman.com 에 로그인하여 발급받을 수 있습니다.
 
 #### SENTRY_DSN
-https://alps-jbnu-sentry.herokuapp.com 에 로그인하여 확인 가능
+[Heroku](https://alps-jbnu-sentry.herokuapp.com)에 SENTRY 올렸으니 해당 링크로 로그인하여 확인 가능합니다.
 
 #### SMTP 설정
 [Mandrill](https://mandrillapp.com)에 alps.jbnu@gmail.com 계정으로 로그인
