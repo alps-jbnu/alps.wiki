@@ -60,6 +60,11 @@ apgdiff가 설치되어야 합니다.
 cat diff.sql
 ```
 
+#### 초기 데이터 삽입
+```console
+alps fixture
+```
+
 #### 테스트 로컬 서버 실행
 ```console
 alps runserver -c local.cfg.yml
