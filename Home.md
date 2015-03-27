@@ -62,7 +62,7 @@ cat diff.sql
 
 #### 초기 데이터 삽입
 ```console
-alps fixture
+alps fixture -c local.cfg.yml
 ```
 
 #### 테스트 로컬 서버 실행
