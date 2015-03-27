@@ -54,6 +54,7 @@ alps migration postgresql:///alps "alembic downgrade <revision_id>"
 ```
 
 #### 마이그레이션 업그레이드 확인
+apgdiff가 설치되어야 합니다.
 ```console
 ./check_migration.sh alps diff.sql
 cat diff.sql
