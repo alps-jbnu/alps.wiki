@@ -67,7 +67,7 @@ alps fixture -c local.cfg.yml
 
 #### 테스트 로컬 서버 실행
 ```console
-alps runserver -c local.cfg.yml
+alps runserver -c local.cfg.yml -h 0.0.0.0
 ```
 
 #### PostgreSQL DB를 이용한 테스트를 할 경우
