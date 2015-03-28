@@ -4,8 +4,8 @@
 (현재 디렉토리에 config 파일 `local.cfg.yml`가 있다고 가정)
 
 ```console
-source ../bin/activate
-sudo env ALPS_CONFIG=$PWD/local.cfg.yml ../bin/uwsgi ../alps-uwsgi.ini &
+source <VENV-PATH>/bin/activate
+sudo env ALPS_CONFIG=$PWD/local.cfg.yml <VENV-PATH>/bin/uwsgi alps-uwsgi.ini &
 sudo service nginx start
 ```
 
